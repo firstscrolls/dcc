@@ -107,15 +107,15 @@
     }
   ],
   "devDependencies": {
-    "@cloudflare/vitest-plugin": "1.11.3",
+    "@cloudflare/vitest-plugin": "1.13.2",
     "@eslint/js": "10.0.1",
     "@vitest/coverage-istanbul": "5.1.2",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "eslint-plugin-html": "8.2.1",
-    "globals": "17.15.0",
-    "prettier": "3.10.2",
+    "globals": "17.15.1",
+    "prettier": "3.10.3",
     "vitest": "5.1.2",
-    "wrangler": "4.173.1"
+    "wrangler": "4.177.0"
   },
   "dependencies": {
     "zod": "4.6.7"
