@@ -1,5 +1,5 @@
 # Python tools for the browser checks and Python lint (CI steps 1, 5 and 6). Pinned; Renovate proposes updates.
-playwright==1.65.3
-pypdf==7.3.0
-ruff==0.17.6
+playwright==1.66.1
+pypdf==7.4.2
+ruff==0.17.8
 pip-audit==2.10.1
